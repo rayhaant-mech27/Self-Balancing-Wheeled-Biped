@@ -1,0 +1,60 @@
+MAIN DEMONSTRATION
+
+1. Open START_SIMULATION.m in MATLAB R2024b and click Run (or F5).
+2. Wait for the simulation to finish. Mechanics Explorer opens automatically.
+3. Use Play in Mechanics Explorer to replay the robot. Use its camera controls
+   to select a useful isometric view. Record that window if desired.
+
+The 48-second sequence:
+  0-2 s    Balance from a small initial tilt
+  2-6 s    Drive forward
+  6-10 s   Forward with left steering
+  10-12 s  Stop
+  12-16 s  Reverse
+  16-20 s  Reverse with right steering
+  20-23 s  Stop
+  23-29 s  Raise from 45 to 25 degrees
+  29-31 s  Hold raised
+  31-37 s  Lower to 62 degrees
+  37-39 s  Hold lowered
+  39-45 s  Return to 45 degrees
+  45-48 s  Settle
+
+LINKAGE PROGRAM
+Open START_LINKAGE_APP.m and Run. Select Exported CAD baseline, then Play loop.
+The alternate Original webpage reference is retained for comparison.
+
+WHAT TO SAY IN THE REVIEW
+"This Phase 1 model integrates nonlinear reduced-order robot dynamics and
+scheduled LQR online in Simulink. A motion-actuated Simscape Multibody CAD
+scene shows the resulting body, linkage and wheel motion. Separate Simscape
+models verify closed-four-bar geometry and fixed-height balancing. Detailed
+3D wheel-ground contact, slip, roll and hopping are deferred."
+
+Do not call the main scene a torque-driven full-CAD contact simulation.
+The simulated hip motion is prescribed, with required torque calculated.
+The wheel torque limits are assumed scenario values, not measured ratings.
+
+CAD CONSTRAINT REPAIRS
+The original SolidWorks assembly was not changed. Angle2 and Coincident15
+were removed from a simulation XML copy. The raw mirrored side lacked
+complete mates. Explicit four-bar joints are used in the main scene.
+Its unconstrained mirrored thigh placement is reconstructed from the other
+thigh; this demo-only placement is also used in its mass-distribution model.
+The original CAD audit and the earlier comparison studies remain preserved.
+
+FILES
+matlab/biped_demo.slx             Combined online demo and CAD scene
+matlab/linkage_simscape.slx       Physical closed-four-bar geometry check
+matlab/balance_simscape.slx       Physical fixed-height balance check
+matlab/mission_command.m         Maneuver sequence and smooth height commands
+matlab/mission_plant.m           Controller and nonlinear state update
+matlab/mission_sfun.m            Simulink interface
+results/biped_demo.csv           Logged results of the combined run
+results/biped_demo_checks.json   Completion and motion checks
+
+To change the demonstration, edit mission_command.m and run again.
+For a video export directly from Mechanics Explorer, run run_biped_demo(true).
+It exports AVI to avoid an MP4-finalization issue observed on this installation.
+Keep MATLAB and Mechanics Explorer open until video export finishes writing.
+A verified 48.05-second MP4 is already included: videos/Biped_Simscape_Demo.mp4.

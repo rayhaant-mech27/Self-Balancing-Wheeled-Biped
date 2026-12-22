@@ -1,0 +1,221 @@
+[Warning: The set of constraints between 'Chassis_1_RIGID' and 'Actuator_1_RIGID' could not be mapped to a joint. A rigid connection has been added between port 'F' of
+'Chassis_1_RIGID' and port 'F' of 'Actuator_1_RIGID' for these constraints.] 
+[Warning: The set of constraints between 'Chassis_1_RIGID' and 'AD_1_RIGID' could not be mapped to a joint. A rigid connection has been added between port 'F1' of 'Chassis_1_RIGID'
+and port 'F1' of 'AD_1_RIGID' for these constraints.] 
+[Warning: The set of constraints between 'Chassis_1_RIGID' and 'Motor_v3_1_RIGID' could not be mapped to a joint. A rigid connection has been added between port 'F3' of
+'Chassis_1_RIGID' and port 'F2' of 'Motor_v3_1_RIGID' for these constraints.] 
+CADBLOCK cad_import_raw/AD_1_RIGID/Solid : simmechanics.library.body_elements.external_file_solid
+CADBLOCK cad_import_raw/AD_2_RIGID/Solid : simmechanics.library.body_elements.external_file_solid
+CADBLOCK cad_import_raw/Actuator_1_RIGID/Solid : simmechanics.library.body_elements.external_file_solid
+CADBLOCK cad_import_raw/Actuator_2_RIGID/Solid : simmechanics.library.body_elements.external_file_solid
+CADBLOCK cad_import_raw/CB_1_RIGID/Solid : simmechanics.library.body_elements.external_file_solid
+CADBLOCK cad_import_raw/CB_2_RIGID/Solid : simmechanics.library.body_elements.external_file_solid
+CADBLOCK cad_import_raw/CD_DE_1_RIGID/Solid : simmechanics.library.body_elements.external_file_solid
+CADBLOCK cad_import_raw/CD_DE_2_RIGID/Solid : simmechanics.library.body_elements.external_file_solid
+CADBLOCK cad_import_raw/Chassis_1_RIGID/Solid : simmechanics.library.body_elements.external_file_solid
+CADBLOCK cad_import_raw/Cylindrical : simmechanics.library.joints.cylindrical_joint
+CADBLOCK cad_import_raw/Motor_v3_1_RIGID/Solid : simmechanics.library.body_elements.external_file_solid
+CADBLOCK cad_import_raw/Motor_v3_2_RIGID/Solid : simmechanics.library.body_elements.external_file_solid
+CADBLOCK cad_import_raw/RC_Wheel_and_Tire_80mm_1_RIGID/Solid : simmechanics.library.body_elements.external_file_solid
+CADBLOCK cad_import_raw/RC_Wheel_and_Tire_80mm_2_RIGID/Solid : simmechanics.library.body_elements.external_file_solid
+CADBLOCK cad_import_raw/Revolute : simmechanics.library.joints.revolute_joint
+CADBLOCK cad_import_raw/Revolute1 : simmechanics.library.joints.revolute_joint
+CADBLOCK cad_import_raw/Revolute2 : simmechanics.library.joints.revolute_joint
+CADBLOCK cad_import_raw/Revolute3 : simmechanics.library.joints.revolute_joint
+CADBLOCK cad_import_raw/SixDOF : simmechanics.library.joints.sixdof_joint
+CADBLOCK cad_import_raw/SixDOF1 : simmechanics.library.joints.sixdof_joint
+CADBLOCK cad_import_raw/SixDOF2 : simmechanics.library.joints.sixdof_joint
+CADBLOCK cad_import_raw/SixDOF3 : simmechanics.library.joints.sixdof_joint
+CADBLOCK cad_import_raw/SixDOF4 : simmechanics.library.joints.sixdof_joint
+CADBLOCK cad_import_raw/SixDOF5 : simmechanics.library.joints.sixdof_joint
+
+BODY BLOCKS
+    {'sm_lib/Belts and Cables'                  }
+    {'sm_lib/Belts and Cables/Belt-Cable...'    }
+    {'sm_lib/Belts and Cables/Belt-Cable End'   }
+    {'sm_lib/Belts and Cables/Belt-Cable Spool' }
+    {'sm_lib/Belts and Cables/Pulley'           }
+    {'sm_lib/Body Elements'                     }
+    {'sm_lib/Body Elements/Brick Solid'         }
+    {'sm_lib/Body Elements/Cylindrical Solid'   }
+    {'sm_lib/Body Elements/Ellipsoidal Solid'   }
+    {'sm_lib/Body Elements/Extruded Solid'      }
+    {'sm_lib/Body Elements/File Solid'          }
+    {'sm_lib/Body Elements/Flexible Bodies'     }
+    {'sm_lib/Body Elements/Graphic'             }
+    {'sm_lib/Body Elements/Inertia'             }
+    {'sm_lib/Body Elements/Inertia Sensor'      }
+    {'sm_lib/Body Elements/Revolved Solid'      }
+    {'sm_lib/Body Elements/Spherical Solid'     }
+    {'sm_lib/Body Elements/Variable Mass'       }
+    {'sm_lib/Constraints'                       }
+    {'sm_lib/Constraints/Angle...'              }
+    {'sm_lib/Constraints/Distance...'           }
+    {'sm_lib/Constraints/Point on Curve...'     }
+    {'sm_lib/Constraints/Point on Surface...'   }
+    {'sm_lib/Curves and Surfaces'               }
+    {'sm_lib/Curves and Surfaces/Disk'          }
+    {'sm_lib/Curves and Surfaces/Grid Surface'  }
+    {'sm_lib/Curves and Surfaces/Infinite Plane'}
+    {'sm_lib/Curves and Surfaces/Line Segment'  }
+    {'sm_lib/Curves and Surfaces/Point'         }
+    {'sm_lib/Curves and Surfaces/Point Cloud'   }
+    {'sm_lib/Curves and Surfaces/Spline'        }
+    {'sm_lib/Forces and...'                     }
+    {'sm_lib/Forces and...'                     }
+    {'sm_lib/Forces and...'                     }
+    {'sm_lib/Forces and...'                     }
+    {'sm_lib/Forces and...'                     }
+    {'sm_lib/Forces and...'                     }
+    {'sm_lib/Forces and...'                     }
+    {'sm_lib/Forces and...'                     }
+    {'sm_lib/Forces and...'                     }
+    {'sm_lib/Forces and...'                     }
+    {'sm_lib/Frames and...'                     }
+    {'sm_lib/Frames and...'                     }
+    {'sm_lib/Frames and...'                     }
+    {'sm_lib/Frames and...'                     }
+    {'sm_lib/Frames and...'                     }
+    {'sm_lib/Gears and...'                      }
+    {'sm_lib/Gears and...'                      }
+    {'sm_lib/Joints'                            }
+    {'sm_lib/Joints/6-DOF Joint'                }
+    {'sm_lib/Joints/Bearing Joint'              }
+    {'sm_lib/Joints/Bushing Joint'              }
+    {'sm_lib/Joints/Cartesian...'               }
+    {'sm_lib/Joints/Constant Velocity...'       }
+    {'sm_lib/Joints/Cylindrical...'             }
+    {'sm_lib/Joints/Gimbal Joint'               }
+    {'sm_lib/Joints/Lead Screw...'              }
+    {'sm_lib/Joints/Pin Slot Joint'             }
+    {'sm_lib/Joints/Planar Joint'               }
+    {'sm_lib/Joints/Prismatic...'               }
+    {'sm_lib/Joints/Rectangular...'             }
+    {'sm_lib/Joints/Revolute Joint'             }
+    {'sm_lib/Joints/Spherical...'               }
+    {'sm_lib/Joints/Telescoping...'             }
+    {'sm_lib/Joints/Universal...'               }
+    {'sm_lib/Joints/Weld Joint'                 }
+    {'sm_lib/Simscape Mechanical...'            }
+    {'sm_lib/Utilities'                         }
+    {'sm_lib/Utilities/Mechanism...'            }
+
+
+BLOCK sm_lib/Body Elements/Brick Solid
+BrickDimensions = [1 1 1]
+BrickDimensions_conf = compiletime
+BrickDimensionsUnits = m
+ExportEntireGeometry = off
+InertiaType = CalculateFromGeometry
+BasedOnType = Density
+Density = 1000
+Density_conf = compiletime
+DensityUnits = kg/m^3
+Mass = 1
+Mass_conf = compiletime
+MassUnits = kg
+CenterOfMass = [0 0 0]
+CenterOfMass_conf = compiletime
+CenterOfMassUnits = m
+MomentsOfInertia = [1 1 1]
+MomentsOfInertia_conf = compiletime
+MomentsOfInertiaUnits = kg*m^2
+ProductsOfInertia = [0 0 0]
+ProductsOfInertia_conf = compiletime
+ProductsOfInertiaUnits = kg*m^2
+GraphicType = FromGeometry
+MarkerShape = Sphere
+MarkerSize = 10
+MarkerSize_conf = compiletime
+GraphicVisPropType = SimpleVisualProperties
+GraphicDiffuseColor = [0.5 0.5 0.5]
+GraphicDiffuseColor_conf = compiletime
+GraphicOpacity = 1
+GraphicOpacity_conf = compiletime
+GraphicSpecularColor = [0.5 0.5 0.5 1.0]
+GraphicSpecularColor_conf = compiletime
+GraphicAmbientColor = [0.15 0.15 0.15 1.0]
+GraphicAmbientColor_conf = compiletime
+GraphicEmissiveColor = [0.0 0.0 0.0 1.0]
+GraphicEmissiveColor_conf = compiletime
+GraphicShininess = 75
+GraphicShininess_conf = compiletime
+DoExposeReferenceFrame = on
+SerializedFrames = <Frames/>
+BlockFunction = simmechanics.library.body_elements.brick_solid
+
+BLOCK sm_lib/Body Elements/Inertia
+InertiaType = PointMass
+Mass = 1
+Mass_conf = compiletime
+MassUnits = kg
+CenterOfMass = [0 0 0]
+CenterOfMass_conf = compiletime
+CenterOfMassUnits = m
+MomentsOfInertia = [1 1 1]
+MomentsOfInertia_conf = compiletime
+MomentsOfInertiaUnits = kg*m^2
+ProductsOfInertia = [0 0 0]
+ProductsOfInertia_conf = compiletime
+ProductsOfInertiaUnits = kg*m^2
+GraphicType = Marker
+MarkerShape = Inertia
+MarkerSize = 20
+MarkerSize_conf = compiletime
+GraphicVisPropType = SimpleVisualProperties
+GraphicDiffuseColor = [0.5 0.5 0.5]
+GraphicDiffuseColor_conf = compiletime
+GraphicOpacity = 1
+GraphicOpacity_conf = compiletime
+GraphicSpecularColor = [0.5 0.5 0.5 1.0]
+GraphicSpecularColor_conf = compiletime
+GraphicAmbientColor = [0.15 0.15 0.15 1.0]
+GraphicAmbientColor_conf = compiletime
+GraphicEmissiveColor = [0.0 0.0 0.0 1.0]
+GraphicEmissiveColor_conf = compiletime
+GraphicShininess = 75
+GraphicShininess_conf = compiletime
+BlockFunction = simmechanics.library.body_elements.inertia
+
+BLOCK sm_lib/Body Elements/File Solid
+ExtGeomFileName = 
+UnitType = FromFile
+ExtGeomFileUnits = m
+ExportConvexHullGeometry = off
+InertiaType = CalculateFromGeometry
+BasedOnType = DensityFromFile
+Density = 1000
+Density_conf = compiletime
+DensityUnits = kg/m^3
+Mass = 1
+Mass_conf = compiletime
+MassUnits = kg
+CenterOfMass = [0 0 0]
+CenterOfMass_conf = compiletime
+CenterOfMassUnits = m
+MomentsOfInertia = [1 1 1]
+MomentsOfInertia_conf = compiletime
+MomentsOfInertiaUnits = kg*m^2
+ProductsOfInertia = [0 0 0]
+ProductsOfInertia_conf = compiletime
+ProductsOfInertiaUnits = kg*m^2
+GraphicType = FromGeometry
+MarkerShape = Sphere
+MarkerSize = 10
+MarkerSize_conf = compiletime
+GraphicVisPropType = SimpleVisualProperties
+GraphicDiffuseColor = [0.5 0.5 0.5]
+GraphicDiffuseColor_conf = compiletime
+GraphicOpacity = 1
+GraphicOpacity_conf = compiletime
+GraphicSpecularColor = [0.5 0.5 0.5 1.0]
+GraphicSpecularColor_conf = compiletime
+GraphicAmbientColor = [0.15 0.15 0.15 1.0]
+GraphicAmbientColor_conf = compiletime
+GraphicEmissiveColor = [0.0 0.0 0.0 1.0]
+GraphicEmissiveColor_conf = compiletime
+GraphicShininess = 75
+GraphicShininess_conf = compiletime
+DoExposeReferenceFrame = on
+SerializedFrames = <Frames/>
+BlockFunction = simmechanics.library.body_elements.external_file_solid

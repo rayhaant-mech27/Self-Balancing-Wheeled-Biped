@@ -1,0 +1,12 @@
+{
+  "completed_seconds": 48,
+  "max_tilt_deg": 2,
+  "min_speed_m_s": -0.12858255599485524,
+  "max_speed_m_s": 0.15060110588605902,
+  "min_yaw_rate_rad_s": -0.34999997225011287,
+  "max_yaw_rate_rad_s": 0.34999997225011292,
+  "min_hip_deg": 25,
+  "max_hip_deg": 62,
+  "peak_hip_torque_Nm": 3.2256439096002669,
+  "peak_wheel_torque_Nm": 0.1634231729750385
+}

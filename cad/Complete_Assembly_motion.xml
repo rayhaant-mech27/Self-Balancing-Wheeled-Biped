@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="11/22/26||00:57:12" using="Simscape Multibody Link Version 7.4" from="SolidWorks 34.3.2"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="Complete_Assembly" uid="Complete_Assembly" version="256">
+<AssemblyFile name="Complete_Assembly.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="CB-2" uid="CB-2" entityUid="CB*:*Default">
+<Transform>
+<Rotation>-0.56918945572338808 0.82220639956966601 0 -0.82220639956966601 -0.56918945572338808 0 0 0 1</Rotation>
+<Translation>-0.03111096932527925 0.082379112554200162 -0.11013000000000009</Translation>
+</Transform>
+</Instance>
+<Instance name="Actuator-2" uid="Actuator-2" entityUid="Actuator*:*Default">
+<Transform>
+<Rotation>-0.023781144968165968 0.99971718858085201 1.9710162037272458e-08 0.99971718858084047 0.023781144968168702 -1.5261645127567533e-07 -1.5304201982125916e-07 1.6075193826060959e-08 -0.99999999999998823</Rotation>
+<Translation>-0.18446963104266939 1.5693372851041856 0.97936039517335116</Translation>
+</Transform>
+</Instance>
+<Instance name="AD-2" uid="AD-2" entityUid="AD*:*Default">
+<Transform>
+<Rotation>0.70710678118654879 0.70710678118654624 0 0.70710678118654624 -0.70710678118654879 2.925264987293267e-16 2.7749562020399137e-16 -1.3619932165253866e-16 -1</Rotation>
+<Translation>-0.08066059298771433 -0.039963293548101637 -0.09313000000000049</Translation>
+</Transform>
+</Instance>
+<Instance name="Motor v3-2" uid="Motor v3-2" entityUid="Motor v3*:*Default">
+<Transform>
+<Rotation>0.97005601995226609 1.0010019432991411e-16 -0.24288128407592263 -0.24288128407592263 -1.1096790664591159e-16 -0.97005601995226609 -1.2405482376550098e-16 1 0</Rotation>
+<Translation>0.00031879235879912521 -0.14985379185490086 -0.14013000000000103</Translation>
+</Transform>
+</Instance>
+<Instance name="RC Wheel and Tire 80mm-2" uid="RC Wheel and Tire 80mm-2" entityUid="RC Wheel and Tire 80mm*:*Default">
+<Transform>
+<Rotation>0.65599191652466426 -0.75476791496081641 0 -0.75476791496081641 -0.65599191652466426 0 0 0 -1</Rotation>
+<Translation>0.00031879235879972434 -0.149853791854901 -0.1546800000000001</Translation>
+</Transform>
+</Instance>
+<Instance name="CD_DE-2" uid="CD_DE-2" entityUid="CD_DE*:*Default">
+<Transform>
+<Rotation>0.72293625706960751 -0.69091473295493311 0 -0.69091473295493311 -0.72293625706960751 1.494303450622011e-16 -1.008675433171221e-16 -1.1029945244502225e-16 -1</Rotation>
+<Translation>-0.11535100877233852 -0.039307434582111576 -0.090130000000000807</Translation>
+</Transform>
+</Instance>
+<Instance name="Chassis-1" uid="Chassis-1" grounded="true" entityUid="Chassis*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-1.0152399999999999 -1.1929799999999999 0.09987</Translation>
+</Transform>
+</Instance>
+<Instance name="CB-1" uid="CB-1" entityUid="CB*:*Default">
+<Transform>
+<Rotation>-0.56918945572338808 0.82220639956966601 0 -0.82220639956966601 -0.56918945572338808 0 0 0 0.99999999999999978</Rotation>
+<Translation>-0.031110969325279236 0.082379112554200162 0.099869999999999542</Translation>
+</Transform>
+</Instance>
+<Instance name="AD-1" uid="AD-1" entityUid="AD*:*Default">
+<Transform>
+<Rotation>-0.70710678118654879 -0.70710678118654624 0 -0.70710678118654624 0.70710678118654879 -2.9252649872932665e-16 2.7749562020399137e-16 -1.3619932165253868e-16 -0.99999999999999989</Rotation>
+<Translation>-0.0018181868854141303 0.038879112554198292 0.10986999999999991</Translation>
+</Transform>
+</Instance>
+<Instance name="Actuator-1" uid="Actuator-1" entityUid="Actuator*:*Default">
+<Transform>
+<Rotation>0.023781144968165968 0.99971718858085201 1.9710162037272415e-08 -0.99971718858084047 0.023781144968168688 -1.5261645127567533e-07 -1.5304201982125916e-07 -1.6075193826060963e-08 0.99999999999998801</Rotation>
+<Translation>-0.1114916195838237 -1.4985289821222287 -0.97962086481862287</Translation>
+</Transform>
+</Instance>
+<Instance name="RC Wheel and Tire 80mm-1" uid="RC Wheel and Tire 80mm-1" entityUid="RC Wheel and Tire 80mm*:*Default">
+<Transform>
+<Rotation>-0.65599191652466415 -0.75476791496081619 0 0.75476791496081619 -0.65599191652466415 0 0 0 1</Rotation>
+<Translation>0.00031879235879972434 -0.149853791854901 0.15441999999999956</Translation>
+</Transform>
+</Instance>
+<Instance name="CD_DE-1" uid="CD_DE-1" entityUid="CD_DE*:*Default">
+<Transform>
+<Rotation>0.72293625706960751 -0.69091473295493311 0 -0.69091473295493311 -0.72293625706960751 -1.494303450622012e-16 1.008675433171221e-16 1.1029945244502225e-16 -0.99999999999999989</Rotation>
+<Translation>-0.11535100877233852 -0.039307434582111563 0.099869999999999737</Translation>
+</Transform>
+</Instance>
+<Instance name="Motor v3-1" uid="Motor v3-1" entityUid="Motor v3*:*Default">
+<Transform>
+<Rotation>0.97005601995226587 1.0010019432991394e-16 0.24288128407592258 -0.24288128407592258 -1.1096790664591154e-16 0.97005601995226587 1.2405482376550095e-16 -1 0</Rotation>
+<Translation>0.00031879235879912868 -0.14985379185490086 0.13986999999999999</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Concentric name="Concentric2">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Chassis-1</Uid>
+</InstancePath>
+<Position>1.013421813114586 1.2318591125541982 -0.007000000000000367</Position>
+<Axis>0 1.3741848702253232e-16 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Actuator-1</Uid>
+</InstancePath>
+<Position>-1.5343653014076599 0.14620372344250024 1.0657101716375541</Position>
+<Axis>1.5304201995169892e-07 1.6075193886782263e-08 -0.99999999999998801</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Perpendicular name="Perpendicular3">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Chassis-1</Uid>
+</InstancePath>
+<Position>1.0123516429580739 1.2768463855970946 -0.05700000000000037</Position>
+<Axis>0.023781559033600755 -0.99971717873103061 1.3877787807814457e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Actuator-1</Uid>
+</InstancePath>
+<Position>-1.5335565538997558 0.12520382780718237 1.0111425892096597</Position>
+<Axis>4.141826236275755e-07 -0.99999999999985234 -3.5189971840161898e-07</Axis>
+</ConstraintGeometry>
+</Perpendicular>
+<Coincident name="Coincident2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Chassis-1</Uid>
+</InstancePath>
+<Position>1.013421813114586 1.2318591125541982 -0.007000000000000367</Position>
+<Axis>0 -1.3741848702253232e-16 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="point">
+<InstancePath>
+<Uid>Actuator-1</Uid>
+</InstancePath>
+<Position>-1.5657044889129006 0.14936135365418621 1.0724906276010702</Position>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric3">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Chassis-1</Uid>
+</InstancePath>
+<Position>1.013421813114586 1.2318591125541982 -0.007000000000000367</Position>
+<Axis>0 1.3741848702253232e-16 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AD-1</Uid>
+</InstancePath>
+<Position>0 0 0.017000000000000001</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Chassis-1</Uid>
+</InstancePath>
+<Position>1.0481637945369742 1.3079815684354887 -3.8857805861880479e-16</Position>
+<Axis>0 1.3741848702253232e-16 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AD-1</Uid>
+</InstancePath>
+<Position>0 0 0.009999999999999995</Position>
+<Axis>0 0 0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric4">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Chassis-1</Uid>
+</InstancePath>
+<Position>0.98412903067472302 1.2753591125541983 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>CB-1</Uid>
+</InstancePath>
+<Position>0 0 0.009999999999999995</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric5">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>AD-1</Uid>
+</InstancePath>
+<Position>0.13499999999999998 0 0.009999999999999995</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>CD_DE-1</Uid>
+</InstancePath>
+<Position>0.024999999999999991 0 0</Position>
+<Axis>0 0 0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric6">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>CB-1</Uid>
+</InstancePath>
+<Position>0.14799999999999999 0 0.009999999999999995</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>CD_DE-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident10">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>AD-1</Uid>
+</InstancePath>
+<Position>0 0 0.009999999999999995</Position>
+<Axis>0 0 0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CD_DE-1</Uid>
+</InstancePath>
+<Position>0.16000000000000003 0 0</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident11">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CB-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CD_DE-1</Uid>
+</InstancePath>
+<Position>0.16000000000000003 0 0</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric7">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>CD_DE-1</Uid>
+</InstancePath>
+<Position>0.16000000000000003 0 0</Position>
+<Axis>0 0 0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Motor v3-1</Uid>
+</InstancePath>
+<Position>0 0.039999999999999994 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident12">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>CD_DE-1</Uid>
+</InstancePath>
+<Position>0.16000000000000003 0 0</Position>
+<Axis>0 0 -0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Motor v3-1</Uid>
+</InstancePath>
+<Position>0 0.039999999999999994 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric8">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Motor v3-1</Uid>
+</InstancePath>
+<Position>0 0.039999999999999994 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>RC Wheel and Tire 80mm-1</Uid>
+</InstancePath>
+<Position>0 0 0.017449999999999993</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident14">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Motor v3-1</Uid>
+</InstancePath>
+<Position>0 -0.023999999999999994 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>RC Wheel and Tire 80mm-1</Uid>
+</InstancePath>
+<Position>0 0 0.0094500000000000139</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+
+
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="AD" uid="AD*:*Default" version="171">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="AD.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.11007394731992247</Mass>
+<CenterOfMass>0.037714646391903174 0 0.0063810056435540403</CenterOfMass>
+<Inertia>2.5862633710498089e-05 0.00022791985444582584 0.00025017995603733703 0 5.7331068288323412e-06 0</Inertia>
+</MassProperties>
+<GeometryFile name="AD_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Actuator" uid="Actuator*:*Default" version="163">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Actuator.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.39000000000000001</Mass>
+<CenterOfMass>-1.5343480818839157 0.14713198049414741 1.0458617636169754</CenterOfMass>
+<Inertia>0.00027323207605506214 0.00028003202720019391 0.00026959313336475619 9.5122502953720137e-06 1.1556965816587316e-06 5.1051721704969342e-08</Inertia>
+</MassProperties>
+<GeometryFile name="Actuator_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="CB" uid="CB*:*Default" version="118">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="CB.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.034835846879117657</Mass>
+<CenterOfMass>0.073999999999999996 0 0.005000000000000001</CenterOfMass>
+<Inertia>1.1119060999133767e-06 7.5992061043294999e-05 7.6523369695223083e-05 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="CB_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="CD_DE" uid="CD_DE*:*Default" version="303">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="CD_DE.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.13938544873818343</Mass>
+<CenterOfMass>0.069414702633994199 0 0.0050000000000000001</CenterOfMass>
+<Inertia>4.3685622292049134e-05 0.00043651856093022707 0.00047788109240997311 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="CD_DE_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Chassis" uid="Chassis*:*Default" version="254">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Chassis.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1.25</Mass>
+<CenterOfMass>1.0414192863930618 1.3022300431810485 -0.10000000000000042</CenterOfMass>
+<Inertia>0.0074277365946955557 0.01024557717358191 0.0063616086564221401 0 0 0.001028762964354234</Inertia>
+</MassProperties>
+<GeometryFile name="Chassis_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Motor v3" uid="Motor v3*:*Default" version="119">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Motor v3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.43500835057825182</Mass>
+<CenterOfMass>-2.7513578083332641e-06 0.032488959369127476 -1.989444478615306e-07</CenterOfMass>
+<Inertia>0.0004422791854633908 0.00011017976296028595 0.00044238481887784144 1.8126013450837411e-09 -5.7517601672342099e-10 -7.5306692876620333e-08</Inertia>
+</MassProperties>
+<GeometryFile name="Motor v3_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Diffuse r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Specular r="0.69803921568627447" g="0.69803921568627447" b="0.69803921568627447" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="RC Wheel and Tire 80mm" uid="RC Wheel and Tire 80mm*:*Default" version="716">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="RC Wheel and Tire 80mm.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.04527137074779615</Mass>
+<CenterOfMass>1.7367043719000806e-13 -8.3124525997653268e-13 0.00064534385126104434</CenterOfMass>
+<Inertia>3.2375487079857846e-05 3.2375487070868265e-05 5.0643724982668289e-05 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="RC Wheel and Tire 80mm_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Diffuse r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Specular r="0.12549019607843137" g="0.12549019607843137" b="0.12549019607843137" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>

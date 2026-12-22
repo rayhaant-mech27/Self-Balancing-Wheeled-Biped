@@ -1,0 +1,10 @@
+{
+  "max_COM_tilt_deg": 0.0075058135724355825,
+  "max_axle_drift_m": 0.0005208123883967534,
+  "peak_per_hip_torque_Nm": 3.2045588705582708,
+  "peak_per_wheel_torque_Nm": 4.46329831633827E-5,
+  "min_total_normal_force_N": 34.880456626509464,
+  "max_required_friction_ratio": 6.2353957348410959E-5,
+  "min_nominal_height_mm": 302.58325803092748,
+  "max_nominal_height_mm": 426.90938727095647
+}

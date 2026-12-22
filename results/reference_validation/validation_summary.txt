@@ -1,0 +1,11 @@
+PASS: 3701 configurations, 25.00 to 62.00 deg.
+Neutral wheel (x,z): (0.030338, -190.888484) mm
+Neutral overall height: 299.988484 mm
+Max |wheel x| relative to A: 1.787338 mm
+Height range: 235.775352 to 353.810082 mm
+Height stroke: 118.034729 mm
+Minimum transmission angle: 40.913417 deg
+Maximum analytic/finite-difference Jacobian error: 2.64e-10 m/rad
+Loop-length residual tolerance: 1e-10 m. Branch and infeasible-geometry checks passed.
+Dimensions from supplied HTML/screenshots; CAD geometry not yet verified.
+No collision, strength, torque, stability or hopping claim is made by this test.

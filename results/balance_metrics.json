@@ -1,0 +1,65 @@
+{
+  "recovery": {
+    "duration_s": 8,
+    "peak_tilt_deg": 5,
+    "final_tilt_deg": -2.1827468857081966E-5,
+    "peak_wheel_torque_Nm": 0.45,
+    "saturation_percent": 0.062460961898813241,
+    "position_error_final_m": 1.4445058964565362E-5,
+    "max_axle_travel_m": 0.049284734444785976,
+    "speed_rmse_m_s": 0.028313559615245058,
+    "settling_to_1deg_s": 0.145
+  },
+  "push": {
+    "duration_s": 8,
+    "peak_tilt_deg": 5,
+    "final_tilt_deg": -0.00020277309881376905,
+    "peak_wheel_torque_Nm": 0.45,
+    "saturation_percent": 0.062460961898813241,
+    "position_error_final_m": -3.7215832380860421E-5,
+    "max_axle_travel_m": 0.049284734444785976,
+    "speed_rmse_m_s": 0.028365127520324447,
+    "settling_to_1deg_s": 0.145
+  },
+  "drive": {
+    "duration_s": 16,
+    "peak_tilt_deg": 5,
+    "final_tilt_deg": -0.10786201778155599,
+    "peak_wheel_torque_Nm": 0.45,
+    "saturation_percent": 0.031240237425804434,
+    "position_error_final_m": -0.0050372723179690215,
+    "max_axle_travel_m": 0.805145686033388,
+    "speed_rmse_m_s": 0.033389273933123929,
+    "settling_to_1deg_s": 8.4050000000000011
+  },
+  "open_loop": {
+    "duration_s": 0.315,
+    "peak_tilt_deg": 45.93112619952543,
+    "final_tilt_deg": 45.93112619952543,
+    "peak_wheel_torque_Nm": 0,
+    "saturation_percent": 0,
+    "position_error_final_m": -0.09283684944374089,
+    "max_axle_travel_m": 0.09283684944374089,
+    "speed_rmse_m_s": 0.35761027787676591,
+    "settling_to_1deg_s": null
+  },
+  "convergence_max_state_difference": 4.4018687639368892E-8,
+  "closed_loop_poles_real": [
+    0.994127057960957,
+    0.994127057960957,
+    0.97014948327717421,
+    0.349193364637621
+  ],
+  "closed_loop_poles_imag": [
+    0.004735257148431875,
+    -0.004735257148431875,
+    0,
+    0
+  ],
+  "K": [
+    -2.5881683669763813,
+    -3.1023566466922432,
+    -13.983519725499367,
+    -2.2315933005560953
+  ]
+}
