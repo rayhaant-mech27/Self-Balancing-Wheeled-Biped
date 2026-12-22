@@ -26,14 +26,14 @@ Select a thumbnail to open its video. The collection includes the Simscape CAD m
 
 ## Project overview
 
-This repository brings together the robot CAD, a cycloidal actuator design, linkage geometry tools, and balance/control simulations. The combined demo computes a reduced-order nonlinear robot response with scheduled LQR control and uses that motion to drive an articulated CAD scene in Simscape. Separate models and studies check the linkage geometry and fixed-height balance behavior.
+This project develops a variable-height wheeled biped with four-bar parallel linkages intended to keep the wheel path close to vertical as body height changes. The mechanical assembly was modelled in SolidWorks. MATLAB planar kinematics and Simscape models are used to study the linkage, while a reduced-order nonlinear model with scheduled LQR is used for balance and drive simulations. A BLDC-driven hip actuator combines a fabricated actuator assembly with an open-source 19:1 cycloidal transmission. Full-system integration and experimental balance validation are still pending.
 
 [Open the MATLAB quick start](SIMULATION_QUICKSTART.txt)
 
 ## Design and implementation
 
 - **Mechanical design:** SolidWorks parts and assembly for the wheeled biped, with STEP exports used by the simulation package.
-- **Cycloidal actuator:** native SolidWorks part files and STEP exports for the actuator design.
+- **Cycloidal actuator:** a fabricated BLDC-driven hip joint actuator using an open-source 19:1 cycloidal transmission. The measured peak output torque is 5.28 N·m and measured backlash is 0.24°. Native SolidWorks parts and STEP exports are included.
 - **Linkage analysis:** MATLAB tools for four-bar forward kinematics, geometry validation, and comparison against a reference configuration.
 - **Balance and motion studies:** MATLAB/Simulink models for LQR balance, drive and steering commands, and prescribed changes in leg height.
 - **Simscape visualization and checks:** an articulated CAD motion demo and separate closed-linkage and fixed-height balance models.
@@ -53,9 +53,17 @@ The included studies report that the analytical and Simscape closed-linkage solu
 - Over the 25–62° linkage range, the maximum absolute horizontal wheel offset from the hip is 2.791 mm.
 - In the ideal fixed-height balance study, a 5° initial tilt enters and remains within 1° after 0.145 s.
 - At the 45° nominal hip angle, the CAD model height is 370.11 mm.
-- A slow symmetric height-change case estimates 3.205 N·m per hip; this is not checked against a measured actuator rating.
+- A slow symmetric height-change case estimates 3.205 N·m per hip. The actuator’s 5.28 N·m peak result is a separate measurement; its continuous capability under the simulated operating conditions has not been established.
 
 These are model results, not evidence of manufactured clearance, actuator capacity, or real-world stability. See the model scope table below for assumptions.
+
+## Cycloidal hip actuator
+
+The actuator pairs a BLDC motor with a 19:1 cycloidal transmission. The fabricated assembly reached a measured peak output torque of 5.28 N·m with 0.24° backlash. These are reported peak and backlash measurements; continuous torque capability, thermal performance, and full robot integration are not established here.
+
+| Assembled actuator | Cycloidal reduction stage | BLDC motor |
+| --- | --- | --- |
+| ![Assembled cycloidal hip actuator](docs/assets/cycloidal_actuator_assembled.png) | ![Exposed cycloidal reduction stage](docs/assets/cycloidal_actuator_reduction_stage.jpg) | ![BLDC motor inside actuator](docs/assets/cycloidal_actuator_bldc_motor.jpg) |
 
 ## Run the MATLAB project
 
@@ -99,9 +107,9 @@ Other build and validation entry points are in `matlab/`. Building or running th
 
 ## Limitations and next steps
 
-The models use idealized control and actuation assumptions. Hardware torque capability, backlash, friction, current limits, collision clearance, print tolerances, state estimation, and closed-loop contact behavior have not been validated. This project package does not show the robot balancing on physical hardware.
+The models use idealized control and actuation assumptions. Hardware friction, current limits, collision clearance, print tolerances, state estimation, and closed-loop contact behavior have not been validated. Full-system integration and experimental balance validation are pending; this repo does not show the robot balancing on physical hardware.
 
-Next steps include adding the URDF if it is ready to share, documenting the actuator fabrication status, checking hardware and controller assumptions, and running low-energy hardware commissioning before making physical balance claims.
+Next steps include adding the URDF and its meshes if ready to share, documenting the cycloidal transmission source and license, completing full-system integration, and validating balance on hardware after checking controller and actuator assumptions.
 
 ## Attribution and licensing
 
